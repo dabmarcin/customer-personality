@@ -1,0 +1,28 @@
+
+# RAPORT ANALIZY OSOBOWOŚCI KLIENTÓW
+Data wygenerowania: 2025-09-09 21:27:37
+
+## Podsumowanie
+- Liczba klientów: 2,240
+- Średni wiek: 56 lat
+- Średni dochód: 52238
+- Średnie wydatki: 606
+
+## Kluczowe wnioski
+1. Segmentacja demograficzna - wyraźne grupy klientów
+2. Wzorce wydatków - silna korelacja między kategoriami premium
+3. Preferencje kanałów - dominacja sklepów stacjonarnych
+4. Czynniki odpowiedzi - Recency, TotalSpend, NumWebPurchases
+5. Potencjał segmentacji - dane idealne do klasteryzacji
+
+## Rekomendacje
+1. Test A/B kampanii retencyjnej
+2. Implementacja scoringu klientów
+3. Personalizacja kanałów komunikacji
+4. Kampania premium dla segmentu wysokowartościowego
+
+## Następne kroki
+1. Strojenie hiperparametrów
+2. UMAP + Gaussian Mixture Models
+3. Monitoring driftu danych
+        

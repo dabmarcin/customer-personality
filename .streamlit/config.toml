@@ -1,0 +1,44 @@
+[theme]
+# Minimalistyczny motyw jasny
+base = "light"
+primaryColor = "#262730"           # Ciemnoszary - główny kolor
+backgroundColor = "#ffffff"        # Biały - tło
+secondaryBackgroundColor = "#f8f9fa"  # Bardzo jasnoszary - tło sekcji
+textColor = "#262730"              # Ciemnoszary - tekst
+font = "sans serif"                # Czcionka
+
+[server]
+# Konfiguracja serwera
+headless = true                    # Uruchom bez interfejsu graficznego
+port = 8501                        # Port aplikacji
+enableCORS = false                 # Wyłącz CORS
+enableXsrfProtection = true        # Włącz ochronę XSRF
+
+# Ustawienia wydajności
+maxUploadSize = 200                # Maksymalny rozmiar pliku (MB)
+maxMessageSize = 200               # Maksymalny rozmiar wiadomości (MB)
+
+[browser]
+# Konfiguracja przeglądarki
+gatherUsageStats = false           # Wyłącz zbieranie statystyk
+serverAddress = "localhost"        # Adres serwera
+serverPort = 8501                  # Port serwera
+
+[logger]
+# Konfiguracja logowania
+level = "info"                     # Poziom logowania
+messageFormat = "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+[client]
+# Konfiguracja klienta
+showErrorDetails = true            # Pokaż szczegóły błędów
+toolbarMode = "minimal"            # Minimalny pasek narzędzi
+
+[global]
+# Ustawienia globalne
+developmentMode = false            # Tryb deweloperski
+showWarningOnDirectExecution = true  # Pokaż ostrzeżenia przy bezpośrednim wykonaniu
+
+[layout]
+# Szeroki layout
+wideMode = true                    # Włącz szeroki layout
