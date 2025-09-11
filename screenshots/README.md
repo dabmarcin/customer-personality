@@ -25,3 +25,4 @@ Ten katalog zawiera zrzuty ekranu aplikacji Customer Personality Analysis.
 - Jakość: wysoka, czytelne teksty i wykresy
 - Zawartość: pełna strona bez scrollowania (jeśli możliwe)
 
+
